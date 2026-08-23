@@ -171,7 +171,7 @@ nav a:hover {
     justify-content: center;
 }
 
-.TRÀ-SỮA-CHÂN-TRAU {
+.TRÀ-SỮA-CHÂN-TRÂU {
     width: 280px;
     height: 280px;
 
@@ -534,3 +534,130 @@ body.dark .coffee-cup {
     }
 
 }
+
+/* =========================
+   Shopping Cart
+   ========================= */
+
+.cart-section {
+    padding: 80px 0;
+    background: #f3f8f2;
+}
+
+.cart-message {
+    margin-bottom: 20px;
+    text-align: center;
+    color: #426347;
+    font-weight: bold;
+}
+
+.cart-items {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #c0d8b7;
+    border-radius: 12px;
+}
+
+.cart-item-info {
+    flex: 1;
+}
+
+.cart-item-info h3 {
+    margin: 0 0 8px;
+    color: #1b3b22;
+}
+
+.cart-item-info p {
+    margin: 3px 0;
+    color: #426347;
+}
+
+.cart-item-price {
+    font-weight: bold;
+    color: #2e7d32 !important;
+}
+
+.remove-button {
+    padding: 9px 16px;
+    border: 1px solid #c62828;
+    border-radius: 6px;
+    background: white;
+    color: #c62828;
+    cursor: pointer;
+}
+
+.remove-button:hover {
+    background: #c62828;
+    color: white;
+}
+
+.cart-total {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 2px solid #c0d8b7;
+    font-size: 22px;
+}
+
+#cartTotal {
+    color: #2e7d32;
+    font-weight: bold;
+}
+
+/* Dark Mode - Shopping Cart */
+body.dark .cart-section {
+    background: #121f14;
+}
+
+body.dark .cart-message {
+    color: #c8beb5;
+}
+
+body.dark .cart-item {
+    background: #233b27;
+    border-color: #40372f;
+}
+
+body.dark .cart-item-info h3,
+body.dark .cart-item-info p {
+    color: #f5eee8;
+}
+
+body.dark .cart-total {
+    border-color: #40372f;
+}
+
+body.dark .remove-button {
+    background: #2a241f;
+    color: #ff8a80;
+}
+
+/* Mobile - Shopping Cart */
+@media (max-width: 768px) {
+    .cart-item {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .remove-button {
+        width: 100%;
+    }
+
+    .cart-total {
+        justify-content: space-between;
+        font-size: 18px;
+    }
+}
+
